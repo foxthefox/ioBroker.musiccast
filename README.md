@@ -387,4 +387,4 @@ The following objects are currently implemented:
 
 The MIT License (MIT)
 
-Copyright (c) 2017-2026 foxthefox <foxthefox@wysiwis.net>
+Copyright (c) 2017-2027 foxthefox <foxthefox@wysiwis.net>
